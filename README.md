@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=800&color=34D399&center=true&vCenter=true&width=620&lines=%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BB%D1%8F+Revit%2C+AutoCAD%2C+nanoCAD%2C+Renga;C%23+/+.NET+%C2%B7+WPF+%C2%B7+MVVM" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=800&color=34D399&center=true&vCenter=true&width=620&lines=%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BB%D1%8F+Revit%2C+AutoCAD%2C+nanoCAD%2C+Renga;C%23+/+.NET" alt="typing" />
 </p>
 
 <p align="center">
