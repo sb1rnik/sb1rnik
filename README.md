@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=180&section=header&text=Nikita%20Sysolov&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=BIM%20Developer%20%C2%B7%20C%23%20%2F%20.NET&descAlignY=60&descSize=18" alt="header" />
+  <img src="./assets/header.svg" width="100%" alt="Nikita Sysolov — BIM Developer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=800&color=0EA5E9&center=true&vCenter=true&width=620&lines=%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BB%D1%8F+Revit%2C+AutoCAD%2C+nanoCAD%2C+Renga;C%23+/+.NET+%C2%B7+WPF+%C2%B7+MVVM;IFC+/+IDS+%E2%80%94+%D0%BC%D0%B0%D0%BF%D0%BF%D0%B8%D0%BD%D0%B3%D0%B8+%D0%B8+%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8+%D0%A6%D0%98%D0%9C" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=800&color=34D399&center=true&vCenter=true&width=620&lines=%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BB%D1%8F+Revit%2C+AutoCAD%2C+nanoCAD%2C+Renga;C%23+/+.NET+%C2%B7+WPF+%C2%B7+MVVM" alt="typing" />
 </p>
 
 <p align="center">
   <a href="https://t.me/SbLrn1k_18"><img src="https://img.shields.io/badge/Telegram-@SbLrn1k__18-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://tivergroup.com"><img src="https://img.shields.io/badge/TiverGroup-BIM_Developer-1e3a8a?style=for-the-badge" alt="TiverGroup" /></a>
-  <img src="https://komarev.com/ghpvc/?username=sb1rnik&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="views" />
+  <a href="https://tivergroup.com"><img src="https://img.shields.io/badge/TiverGroup-BIM_Developer-065f46?style=for-the-badge" alt="TiverGroup" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sb1rnik&style=for-the-badge&color=10b981&label=PROFILE+VIEWS" alt="views" />
 </p>
 
 ---
@@ -92,12 +92,12 @@
 ## 📊 Активность
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sb1rnik&theme=tokyonight" alt="summary" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sb1rnik&theme=github_dark" alt="summary" />
 </p>
 <p align="center">
-  <img height="160" src="https://streak-stats.demolab.com?user=sb1rnik&theme=tokyonight&hide_border=true" alt="streak" />
+  <img height="160" src="https://streak-stats.demolab.com?user=sb1rnik&theme=dark&hide_border=true&background=04130E&ring=34D399&fire=34D399&currStreakLabel=34D399&sideLabels=ECFDF5&currStreakNum=ECFDF5&sideNums=ECFDF5&dates=6EE7B7&stroke=10B981" alt="streak" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:1e3a8a&height=100&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:04130e,100:10b981&height=100&section=footer" alt="footer" />
 </p>
